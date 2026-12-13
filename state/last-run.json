@@ -1,9 +1,12 @@
 {
- "mode": "daily",
- "datum": "2026-12-12T17:53:51+00:00",
- "duur_min": 0.0,
- "pagina's": 0,
- "resultaat": {},
+ "mode": "full",
+ "datum": "2026-12-13T18:10:03+00:00",
+ "duur_min": 246.8,
+ "pagina's": 10614,
+ "resultaat": {
+  "bijgewerkt": 3019,
+  "ongewijzigd": 7595
+ },
  "verwijderd": 0,
  "mislukt": []
 }
