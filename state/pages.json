@@ -1,9 +1,9 @@
 {
  "https://www.donateursbelangen.nl/": {
-  "changed": "2026-12-13T17:41:47+00:00",
-  "hash": "746ea95e23c276e11e618425dbc11cc7072bf1872ee158453e5340c4020a1540",
-  "lastmod": "2026-11-05",
-  "rendered": "2026-12-13T17:41:47+00:00"
+  "changed": "2026-12-16T14:06:15+00:00",
+  "hash": "8668c72cac5ea308eaf7f0ecd1b9365989852b67921e19d1e886653d72c26f32",
+  "lastmod": "2026-12-16",
+  "rendered": "2026-12-16T14:06:15+00:00"
  },
  "https://www.donateursbelangen.nl/aansluiten": {
   "changed": "2026-10-24T14:50:32+00:00",
@@ -20495,6 +20495,12 @@
   "lastmod": "",
   "rendered": "2026-12-13T17:23:06+00:00"
  },
+ "https://www.donateursbelangen.nl/goede-doel/coders-beyond-borders/r/7J0beiONx7HlpR": {
+  "changed": "2026-12-16T14:06:12+00:00",
+  "hash": "0e4bc926496b685cd4e25e9b18f0456187ff24761cfde55817d600d754e340f0",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:12+00:00"
+ },
  "https://www.donateursbelangen.nl/goede-doel/collectieve_isra%C3%ABl_actie_of_cia/r/ZrCzPFUiIOYpP1": {
   "changed": "2026-12-13T17:18:01+00:00",
   "hash": "dc654021bed554f04aa56aae28da4052ef4d61aad0610d883ae54c773449fc79",
@@ -20980,6 +20986,12 @@
   "hash": "e575e5a3091df298233836e472e880e312d310272db7fce374d245fe3d8dabb3",
   "lastmod": "",
   "rendered": "2026-12-13T16:51:39+00:00"
+ },
+ "https://www.donateursbelangen.nl/goede-doel/dierenvoedselbank-053/r/TIXu9sO7F4Bn74": {
+  "changed": "2026-12-16T14:06:11+00:00",
+  "hash": "017abf1c199cf56dc77e2618fd88a2b4b40c62f289af36b210008f0b302f540b",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:11+00:00"
  },
  "https://www.donateursbelangen.nl/goede-doel/dierenvoedselbank-animalcare-limburg/r/ZWquRjK1ALIUjX": {
   "changed": "2026-12-13T16:54:44+00:00",
@@ -30731,6 +30743,12 @@
   "lastmod": "",
   "rendered": "2026-12-13T16:40:04+00:00"
  },
+ "https://www.donateursbelangen.nl/nieuws-details/brutale-bankpastruc-benadeelt-goede-doelen/r/YLNUSvYSgTd9i4": {
+  "changed": "2026-12-16T14:06:07+00:00",
+  "hash": "cec02790ca5834a44ac15fe75820af8f4c0efd683393fc89d4e18531fa3e2d28",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:07+00:00"
+ },
  "https://www.donateursbelangen.nl/nieuws-details/buckaroo-lanceert-mobiele-betaaloplossing-tap-to-pay/r/0LvO7JLAZfzSW7": {
   "changed": "2026-10-24T18:47:06+00:00",
   "hash": "b27e472920bc0c1a5ed4b297fb8a7bcfb4377cc8bd1869ac3aa88129b1200b50",
@@ -33766,6 +33784,12 @@
   "hash": "e39011c33a1afa755baa65e87d83135394998e723e25a262b3ff86c8423e5e34",
   "lastmod": "",
   "rendered": "2026-12-13T16:40:39+00:00"
+ },
+ "https://www.donateursbelangen.nl/nieuws-details/politie-houdt-nepcollectant-aan-op-markt-in-mill/r/FbiGdVcwcQmY7a": {
+  "changed": "2026-12-16T14:06:13+00:00",
+  "hash": "0399df9435deedc8fc38abd74354a5f10cc23548a5e1104e78c44d770816a2ec",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:13+00:00"
  },
  "https://www.donateursbelangen.nl/nieuws-details/politie-onderzoekt-collectanten-bij-albert-heijn-die-geld-inzamelen-voor-kinderen-website-wekt-argwaan/r/XqO89ELNKFWXvs": {
   "changed": "2026-10-24T18:40:19+00:00",
@@ -45545,6 +45569,12 @@
   "lastmod": "",
   "rendered": "2026-12-13T15:37:39+00:00"
  },
+ "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-brief/coders-beyond-borders/r/7J0beiONx7HlpR": {
+  "changed": "2026-12-16T14:06:05+00:00",
+  "hash": "070b30d28cb318018bdebb70f2d803196a58a88d40b2f8bf8bf1a32903d371d7",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:05+00:00"
+ },
  "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-brief/collectieve_isra%C3%ABl_actie_of_cia/r/ZrCzPFUiIOYpP1": {
   "changed": "2026-11-29T09:42:15+00:00",
   "hash": "40ea817b85afe302e1f7d381705d320088e6ea7496990b336df2a5de0ba1c1de",
@@ -46030,6 +46060,12 @@
   "hash": "354894cee93eebcd6bff5872042ab7b340d06bed2894fe0ff9d4a4432bf9dc51",
   "lastmod": "",
   "rendered": "2026-12-13T15:43:17+00:00"
+ },
+ "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-brief/dierenvoedselbank-053/r/TIXu9sO7F4Bn74": {
+  "changed": "2026-12-16T14:06:07+00:00",
+  "hash": "c150a85ec503520f31471b114df7a47aa74c14070802bf8534d5810aad161ce2",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:07+00:00"
  },
  "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-brief/dierenvoedselbank-animalcare-limburg/r/ZWquRjK1ALIUjX": {
   "changed": "2026-11-29T09:43:14+00:00",
@@ -54893,6 +54929,12 @@
   "lastmod": "",
   "rendered": "2026-12-13T14:43:05+00:00"
  },
+ "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-email/coders-beyond-borders/r/7J0beiONx7HlpR": {
+  "changed": "2026-12-16T14:06:05+00:00",
+  "hash": "d68651945b02a81a2540a5433fb10cf97e6b5cb9da4020707e6af5b09cffd454",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:05+00:00"
+ },
  "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-email/collectieve_isra%C3%ABl_actie_of_cia/r/ZrCzPFUiIOYpP1": {
   "changed": "2026-12-13T14:26:06+00:00",
   "hash": "bd3803465ba54d3cab8e47a87f528f71169e0ec3dd251188863efd0c297a1eb6",
@@ -55378,6 +55420,12 @@
   "hash": "658ed3b6a1f9a9c5ac16286ca13d46a827b5f7f06cc3cd28a387a7bf96a4fce2",
   "lastmod": "",
   "rendered": "2026-12-13T14:37:38+00:00"
+ },
+ "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-email/dierenvoedselbank-053/r/TIXu9sO7F4Bn74": {
+  "changed": "2026-12-16T14:06:07+00:00",
+  "hash": "be3f8f0e9bc74e3aa412982f066cc39332378759233ff4eab85ef8e82aed77c6",
+  "lastmod": "",
+  "rendered": "2026-12-16T14:06:07+00:00"
  },
  "https://www.donateursbelangen.nl/opzeggen-goed-doel-per-email/dierenvoedselbank-animalcare-limburg/r/ZWquRjK1ALIUjX": {
   "changed": "2026-12-13T14:30:41+00:00",
