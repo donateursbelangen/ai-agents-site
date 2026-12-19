@@ -1,9 +1,11 @@
 {
  "mode": "daily",
- "datum": "2026-12-18T09:19:10+00:00",
- "duur_min": 0.0,
- "pagina's": 0,
- "resultaat": {},
+ "datum": "2026-12-19T08:59:41+00:00",
+ "duur_min": 0.2,
+ "pagina's": 3,
+ "resultaat": {
+  "bijgewerkt": 3
+ },
  "verwijderd": 0,
  "mislukt": []
 }
