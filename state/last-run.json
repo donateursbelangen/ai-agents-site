@@ -1,11 +1,15 @@
 {
- "mode": "daily",
- "datum": "2026-12-19T08:59:41+00:00",
- "duur_min": 0.2,
- "pagina's": 3,
+ "mode": "full",
+ "datum": "2026-12-20T09:49:20+00:00",
+ "duur_min": 238.6,
+ "pagina's": 10670,
  "resultaat": {
-  "bijgewerkt": 3
+  "ongewijzigd": 7601,
+  "bijgewerkt": 3068,
+  "mislukt": 1
  },
  "verwijderd": 0,
- "mislukt": []
+ "mislukt": [
+  "https://www.donateursbelangen.nl/whitepaper-de-donateur-centraal-stellen"
+ ]
 }
